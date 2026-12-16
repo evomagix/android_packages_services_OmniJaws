@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: The OmniROM Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- OmniJaws -->
+    <string name="omnijaws_activity_title">El tiempo</string>
+
+    <!-- Ajustes -->
+    <string name="omnijaws_weather_config_title">Ajustes del servicio</string>
+    <string name="omnijaws_back">Atrás</string>
+    <string name="omnijaws_category_general">General</string>
+    <string name="omnijaws_category_appearance">Apariencia</string>
+    <string name="omnijaws_category_api">API</string>
+    <string name="omnijaws_category_notifications">Notificaciones</string>
+    <string name="omnijaws_notify_forecast_title">Pronóstico diario</string>
+    <string name="omnijaws_notify_forecast_summary">Pronóstico de hoy por la mañana y de mañana por la tarde</string>
+    <string name="omnijaws_notify_ongoing_title">Notificación persistente</string>
+    <string name="omnijaws_notify_ongoing_summary">Mostrar el tiempo actual en el panel de notificaciones</string>
+    <string name="omnijaws_channel_forecast">Pronóstico diario</string>
+    <string name="omnijaws_channel_ongoing">Tiempo actual</string>
+    <string name="omnijaws_notification_precip_chance"><xliff:g id="percent" example="40">%1$d</xliff:g>%% de probabilidad de precipitación</string>
+    <string name="omnijaws_enable_title">Activar</string>
+    <string name="omnijaws_provider_title">Proveedor meteorológico</string>
+    <string name="omnijaws_units_title">Unidad</string>
+    <string name="omnijaws_unit_metric">Métrico (°C)</string>
+    <string name="omnijaws_unit_imperial">Imperial (°F)</string>
+    <string name="omnijaws_update_interval_title">Intervalo de actualización</string>
+    <string name="omnijaws_interval_1_hour">1 hora</string>
+    <string name="omnijaws_interval_2_hour">2 horas</string>
+    <string name="omnijaws_interval_4_hour">4 horas</string>
+    <string name="omnijaws_interval_6_hour">6 horas</string>
+    <string name="omnijaws_interval_12_hour">12 horas</string>
+    <string name="omnijaws_last_update_time">Última actualización</string>
+    <string name="omnijaws_weather_last_update_never">Nunca</string>
+    <string name="omnijaws_custom_location_title">Ubicación personalizada</string>
+    <string name="omnijaws_custom_location_summary">Usar una ubicación seleccionada manualmente</string>
+    <string name="omnijaws_weather_custom_location_title">Ubicación</string>
+    <string name="omnijaws_weather_custom_location_missing">Establecer ubicación personalizada</string>
+    <string name="omnijaws_grant_location_permission_title">Conceder permiso de ubicación</string>
+    <string name="omnijaws_grant_location_permission_summary">Necesario para la ubicación automática</string>
+    <string name="omnijaws_grant_background_location_title">Permitir ubicación todo el tiempo</string>
+    <string name="omnijaws_grant_background_location_summary">Necesario para mantener actualizados el widget y el tiempo en la pantalla de bloqueo en segundo plano</string>
+    <string name="omnijaws_weather_icon_pack_title">Paquete de iconos del tiempo</string>
+    <string name="omnijaws_weather_icon_pack_more">Obtener más</string>
+    <string name="omnijaws_icon_theme_title">Tema de iconos</string>
+    <string name="omnijaws_widget_sub_locality_title">Mostrar zona</string>
+    <string name="omnijaws_widget_sub_locality_summary">Mostrar el barrio debajo del nombre de la ciudad</string>
+    <string name="omnijaws_theme_system">Seguir el sistema</string>
+    <string name="omnijaws_theme_light">Claro</string>
+    <string name="omnijaws_theme_dark">Oscuro</string>
+    <string name="omnijaws_icons_dark">Iconos oscuros</string>
+    <string name="omnijaws_icons_light">Iconos claros</string>
+
+    <!-- API de OWM / Pirate Weather / Visual Crossing -->
+    <string name="omnijaws_owm_key">Clave personalizada de OWM</string>
+    <string name="omnijaws_pirate_weather_key">Clave API de Pirate Weather</string>
+    <string name="omnijaws_provider_disabled">Proveedor desactivado</string>
+    <string name="omnijaws_api_key_note">Pirate Weather y Visual Crossing requieren una clave API para funcionar, y se recomienda una clave personalizada para OpenWeatherMap. Pulsa en «Última actualización» para forzar una actualización y probar tu clave.</string>
+    <string name="omnijaws_api_links_note"><![CDATA[Obtener claves API: <a href="https://pirate-weather.apiable.io/products/weather-data/plans">Pirate Weather</a> | <a href="https://openweathermap.org/price">OpenWeatherMap</a> | <a href="https://www.visualcrossing.com/">Visual Crossing</a>]]></string>
+
+    <!-- Panel principal -->
+    <string name="omnijaws_menu_title">Menú</string>
+    <string name="omnijaws_update_title">Actualizar</string>
+    <string name="omnijaws_settings_title">Ajustes</string>
+    <string name="omnijaws_temperature_low">Mín.</string>
+    <string name="omnijaws_temperature_high">Máx.</string>
+    <string name="omnijaws_dashboard_error_subtitle">Comprueba los ajustes o intenta actualizar</string>
+    <string name="omnijaws_dashboard_provider_attribution">Datos meteorológicos proporcionados por %1$s</string>
+
+    <!-- Tarjeta de pronóstico -->
+    <string name="omnijaws_forecast_card_hourly_title">Pronóstico por horas</string>
+    <string name="omnijaws_forecast_card_title">Pronóstico de varios días</string>
+    <string name="omnijaws_forecast_show_more">Mostrar más</string>
+    <string name="omnijaws_forecast_show_less">Mostrar menos</string>
+    <string name="omnijaws_forecast_today">Hoy</string>
+    <string name="omnijaws_forecast_yesterday">Ayer</string>
+    <string name="omnijaws_forecast_tomorrow">Mañana</string>
+    <string name="omnijaws_forecast_view_line">Línea</string>
+    <string name="omnijaws_forecast_view_list">Lista</string>
+
+    <!-- Detalles del tiempo -->
+    <string name="omnijaws_detail_feels_like">Sensación térmica</string>
+    <string name="omnijaws_detail_uv_index">Índice UV</string>
+    <string name="omnijaws_detail_humidity">Humedad</string>
+    <string name="omnijaws_detail_wind">Viento</string>
+    <string name="omnijaws_detail_pressure">Presión</string>
+    <string name="omnijaws_detail_visibility">Visibilidad</string>
+    <string name="omnijaws_detail_sunrise_sunset">Amanecer y atardecer</string>
+    <string name="omnijaws_detail_dew_point">Punto de rocío</string>
+    <string name="omnijaws_detail_air_quality">Calidad del aire</string>
+
+    <!-- Niveles de índice UV -->
+    <string name="omnijaws_uv_level_low">Bajo</string>
+    <string name="omnijaws_uv_level_moderate">Moderado</string>
+    <string name="omnijaws_uv_level_high">Alto</string>
+    <string name="omnijaws_uv_level_very_high">Muy alto</string>
+    <string name="omnijaws_uv_level_extreme">Extremo</string>
+
+    <!-- Calidad del aire -->
+    <string name="omnijaws_aqi_level_good">Buena</string>
+    <string name="omnijaws_aqi_level_moderate">Moderada</string>
+    <string name="omnijaws_aqi_level_sensitive">Perjudicial para grupos sensibles</string>
+    <string name="omnijaws_aqi_level_unhealthy">Perjudicial</string>
+    <string name="omnijaws_aqi_level_very_unhealthy">Muy perjudicial</string>
+    <string name="omnijaws_aqi_level_hazardous">Peligrosa</string>
+    <string name="omnijaws_aqi_level_satisfactory">Satisfactoria</string>
+    <string name="omnijaws_aqi_level_poor">Mala</string>
+    <string name="omnijaws_aqi_level_very_poor">Muy mala</string>
+    <string name="omnijaws_aqi_level_severe">Grave</string>
+
+    <!-- Concentraciones de partículas -->
+    <string name="omnijaws_aqi_pm25_format">PM2,5 %1$d µg/m³</string>
+    <string name="omnijaws_aqi_pm10_format">PM10 %1$d µg/m³</string>
+
+    <!-- Visibilidad -->
+    <string name="omnijaws_visibility_level_clear">Despejada</string>
+    <string name="omnijaws_visibility_level_good">Buena</string>
+    <string name="omnijaws_visibility_level_moderate">Moderada</string>
+    <string name="omnijaws_visibility_level_poor">Mala</string>
+
+    <!-- Punto de rocío -->
+    <string name="omnijaws_dew_point_dry">Seco</string>
+    <string name="omnijaws_dew_point_comfortable">Agradable</string>
+    <string name="omnijaws_dew_point_slightly_humid">Ligeramente húmedo</string>
+    <string name="omnijaws_dew_point_humid">Húmedo</string>
+
+    <!-- Presión -->
+    <string name="omnijaws_pressure_level_low">Baja</string>
+    <string name="omnijaws_pressure_level_normal">Normal</string>
+    <string name="omnijaws_pressure_level_high">Alta</string>
+
+    <!-- Duración del día -->
+    <string name="omnijaws_daylight_duration_format">%1$dh %2$dm</string>
+
+    <!-- Servicio -->
+    <string name="omnijaws_service_unkown">Sin datos meteorológicos</string>
+    <string name="omnijaws_service_waiting">Esperando…</string>
+    <string name="omnijaws_service_init">Esperando…</string>
+    <string name="omnijaws_service_progress">Actualizando…</string>
+    <string name="omnijaws_service_error">Error al cargar los datos meteorológicos</string>
+    <string name="omnijaws_service_last_update">Última actualización:</string>
+    <string name="omnijaws_city_unkown">Desconocida</string>
+    <string name="omnijaws_detail_header">El tiempo</string>
+    <string name="omnijaws_label_default">El tiempo</string>
+
+    <!-- Ubicación -->
+    <string name="omnijaws_location_browse_activity_title">Seleccionar ubicación</string>
+    <string name="omnijaws_location_query_hint">Buscar ubicación</string>
+    <string name="omnijaws_location_city_name">Nombre de la ciudad</string>
+
+    <!-- Widget -->
+    <string name="omnijaws_weather_widget">Widget del tiempo</string>
+    <string name="omnijaws_weather_widget_desc">Tiempo actual y pronóstico de varios días</string>
+    <string name="omnijaws_weather_pebble_widget">Píldora del tiempo</string>
+    <string name="omnijaws_weather_pebble_widget_desc">Temperatura y estado actual</string>
+    <string name="omnijaws_service_disabled">Servicio desactivado</string>
+    <string name="omnijaws_service_error_long">Error al cargar los datos meteorológicos</string>
+    <string name="omnijaws_service_error_location">Ubicación no disponible</string>
+    <string name="omnijaws_service_error_network">Sin conexión de red</string>
+    <string name="omnijaws_color_theme_title">Tema</string>
+    <string name="omnijaws_theme_follow_widget">Seguir widget</string>
+    <string name="omnijaws_theme_follow_app">Seguir aplicación</string>
+    <string name="omnijaws_bg_transparency_title">Transparencia</string>
+    <string name="omnijaws_trans_semi">Semitransparente</string>
+    <string name="omnijaws_trans_full">Transparente</string>
+    <string name="omnijaws_trans_solid">Sólido</string>
+
+    <!-- Condiciones meteorológicas -->
+    <string name="omnijaws_weather_0">Tornado</string>
+    <string name="omnijaws_weather_1">Tormenta tropical</string>
+    <string name="omnijaws_weather_2">Huracán</string>
+    <string name="omnijaws_weather_3">Tormentas eléctricas severas</string>
+    <string name="omnijaws_weather_4">Tormentas eléctricas</string>
+    <string name="omnijaws_weather_5">Lluvia y nieve mezcladas</string>
+    <string name="omnijaws_weather_6">Lluvia y aguanieve</string>
+    <string name="omnijaws_weather_7">Nieve y aguanieve</string>
+    <string name="omnijaws_weather_8">Llovizna helada</string>
+    <string name="omnijaws_weather_9">Llovizna</string>
+    <string name="omnijaws_weather_10">Lluvia helada</string>
+    <string name="omnijaws_weather_11">Chubascos</string>
+    <string name="omnijaws_weather_12">Chubascos</string>
+    <string name="omnijaws_weather_13">Ráfagas de nieve</string>
+    <string name="omnijaws_weather_14">Chubascos débiles de nieve</string>
+    <string name="omnijaws_weather_15">Ventisca de nieve</string>
+    <string name="omnijaws_weather_16">Nieve</string>
+    <string name="omnijaws_weather_17">Granizo</string>
+    <string name="omnijaws_weather_18">Aguanieve</string>
+    <string name="omnijaws_weather_19">Polvo</string>
+    <string name="omnijaws_weather_20">Niebla</string>
+    <string name="omnijaws_weather_21">Calima</string>
+    <string name="omnijaws_weather_22">Humo</string>
+    <string name="omnijaws_weather_23">Borrascoso</string>
+    <string name="omnijaws_weather_24">Ventoso</string>
+    <string name="omnijaws_weather_25">Frío</string>
+    <string name="omnijaws_weather_26">Nublado</string>
+    <string name="omnijaws_weather_27">Mayormente nublado</string>
+    <string name="omnijaws_weather_28">Mayormente nublado</string>
+    <string name="omnijaws_weather_29">Parcialmente nublado</string>
+    <string name="omnijaws_weather_30">Parcialmente nublado</string>
+    <string name="omnijaws_weather_31">Despejado</string>
+    <string name="omnijaws_weather_32">Soleado</string>
+    <string name="omnijaws_weather_33">Despejado</string>
+    <string name="omnijaws_weather_34">Despejado</string>
+    <string name="omnijaws_weather_35">Lluvia y granizo</string>
+    <string name="omnijaws_weather_36">Caluroso</string>
+    <string name="omnijaws_weather_37">Tormentas aisladas</string>
+    <string name="omnijaws_weather_38">Tormentas dispersas</string>
+    <string name="omnijaws_weather_39">Chubascos dispersos</string>
+    <string name="omnijaws_weather_40">Chubascos de lluvia</string>
+    <string name="omnijaws_weather_41">Nieve intensa</string>
+    <string name="omnijaws_weather_42">Chubascos de nieve dispersos</string>
+    <string name="omnijaws_weather_43">Nieve intensa</string>
+    <string name="omnijaws_weather_44">Parcialmente nublado</string>
+    <string name="omnijaws_weather_45">Chubascos tormentosos</string>
+    <string name="omnijaws_weather_46">Chubascos de nieve</string>
+    <string name="omnijaws_weather_47">Chubascos tormentosos aislados</string>
+    <string name="omnijaws_weather_3200">No disponible</string>
+
+    <!-- Pronóstico por horas -->
+    <string name="omnijaws_hourly_now">Ahora</string>
+    <string name="omnijaws_hourly_tab_temperature">Temperatura</string>
+    <string name="omnijaws_hourly_tab_precipitation">Precipitación</string>
+
+    <!-- Unidades -->
+    <string name="omnijaws_unit_km">km</string>
+    <string name="omnijaws_unit_mi">mi</string>
+
+    <!-- Errores específicos -->
+    <string name="omnijaws_error_network">No se pudo conectar con el servicio meteorológico</string>
+    <string name="omnijaws_error_location">Tu ubicación no está disponible</string>
+    <string name="omnijaws_error_disabled">El servicio meteorológico está desactivado</string>
+    <string name="omnijaws_error_location_services_off">La ubicación está desactivada</string>
+    <string name="omnijaws_error_location_services_off_summary">Activa la ubicación para ver el tiempo donde estás o elige una ubicación manualmente</string>
+    <string name="omnijaws_error_location_permission">Se necesita acceso a la ubicación</string>
+    <string name="omnijaws_error_location_permission_summary">Permite el acceso a la ubicación para ver el tiempo donde estás o elige una ubicación manualmente</string>
+    <string name="omnijaws_action_open_location_settings">Abrir ajustes de ubicación</string>
+    <string name="omnijaws_action_grant_location_permission">Permitir acceso a la ubicación</string>
+    <string name="omnijaws_action_pick_location">Elegir ubicación manualmente</string>
+    <string name="omnijaws_error_custom_location_missing">Ninguna ubicación seleccionada</string>
+    <string name="omnijaws_error_custom_location_missing_summary">Elige una ubicación para ver su tiempo o desactiva la ubicación personalizada en los ajustes</string>
+    <string name="omnijaws_action_choose_location">Elegir ubicación</string>
+    <string name="omnijaws_error_api_key_missing">Se necesita una clave API</string>
+    <string name="omnijaws_error_api_key_missing_summary">El proveedor seleccionado requiere una clave API. Añádela en Ajustes o elige otro proveedor.</string>
+    <string name="omnijaws_error_api_key_invalid">La clave API fue rechazada</string>
+    <string name="omnijaws_error_api_key_invalid_summary">Comprueba la clave API y su plan en Ajustes o elige otro proveedor.</string>
+    <string name="omnijaws_error_rate_limited">Demasiadas solicitudes meteorológicas</string>
+    <string name="omnijaws_error_rate_limited_summary">El proveedor meteorológico está limitando las solicitudes. Inténtalo de nuevo más tarde.</string>
+
+    <!-- Clave Visual Crossing y genéricos -->
+    <string name="omnijaws_visual_crossing_key">Clave API de Visual Crossing</string>
+    <string name="generic_settings">Ajustes</string>
+    <string name="generic_appearance">Apariencia</string>
+    <string name="generic_back">Atrás</string>
+    <string name="generic_unknown">Desconocido</string>
+</resources>

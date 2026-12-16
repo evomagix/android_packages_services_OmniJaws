@@ -264,7 +264,7 @@
     <string name="omnijaws_provider_visualcrossing" translatable="false">Visual Crossing</string>
 
     <!-- Visual Crossing API key preference title -->
-    <string name="omnijaws_visual_crossing_key" translatable="false">Visual Crossing API key</string>
+    <string name="omnijaws_visual_crossing_key">Visual Crossing API key</string>
     <string name="generic_settings">Settings</string>
     <string name="generic_appearance">Appearance</string>
     <string name="generic_back">Back</string>
